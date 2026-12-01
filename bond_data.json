@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T04:46:28+00:00",
+  "generated_at": "2026-12-01T11:55:58+00:00",
   "last_observation_date": "2026-10-30",
   "frequency": "Completed calendar months; last available observation; inner join on month",
   "sources": {
@@ -13,17 +13,28 @@
       ]
     },
     "yield": {
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2004-01-01",
-      "name": "FRED DGS10",
+      "url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates",
+      "urls": [
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2020",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2021",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2022",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2023",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2024",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      ],
+      "name": "U.S. Treasury daily 10-year par yield",
       "columns": [
-        "observation_date or DATE",
-        "DGS10"
-      ]
+        "NEW_DATE",
+        "BC_10YEAR"
+      ],
+      "fallback_reason": "Download failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2004-01-01: The read operation timed out",
+      "note": "Official Treasury alternative to FRED DGS10; not a FRED download. No mixing of providers."
     },
     "gold": {
       "file": "data.json",
       "source": "Yahoo Finance via yfinance",
-      "fetched_at": "2026-11-28T04:46:27+00:00"
+      "fetched_at": "2026-12-01T11:55:56+00:00"
     }
   },
   "definitions": {
@@ -41,21 +52,11 @@
   "default_window": {
     "start_month": "2023-04",
     "end_month": "2023-10",
-    "candidate_count": 66,
+    "candidate_count": 65,
     "term_premium_change_bps": 114.34294693137433,
     "gld_return_pct": -0.38419913419913687
   },
   "observations": [
-    {
-      "month": "2020-11",
-      "acm_date": "2020-11-30",
-      "treasury_yield_date": "2020-11-30",
-      "acm_term_premium_pct": -0.9677513843815999,
-      "treasury_10y_yield_pct": 0.84,
-      "modified_duration_years": 9.572261274409335,
-      "gld_price_date": "2020-11-30",
-      "gld_adjusted_close_usd": 166.67
-    },
     {
       "month": "2020-12",
       "acm_date": "2020-12-31",
