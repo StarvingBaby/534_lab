@@ -1,5 +1,5 @@
 {
-  "ok": true,
-  "attempted_at": "2026-12-01T11:55:58.295655+00:00",
-  "error": null
+  "ok": false,
+  "attempted_at": "2026-12-02T18:18:00.615968+00:00",
+  "error": "HTTP Error 404: Not Found"
 }
